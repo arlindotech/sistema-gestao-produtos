@@ -4,7 +4,7 @@
 Sistema web desenvolvido para gerenciamento de produtos, permitindo cadastro, edição, exclusão e pesquisa de informações de forma intuitiva e segura.
 
 ## Desenvolvido por
-**Ardiles Amando Diogo**  
+**Arlindo Mucamuene**  
 arlindomario.mucamuene@gmail.com
 
 ## Tecnologias Utilizadas
@@ -24,4 +24,16 @@ arlindomario.mucamuene@gmail.com
 ### Servidor
 - Apache (XAMPP)
 
-## Estrutura do Projeto
+## Funcionalidades
+-Cadastro de produtos  
+-Edição de produtos  
+-Exclusão de produtos  
+-Pesquisa dinâmica (AJAX)  
+-Autenticação de usuários  
+
+## Como Instalar
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/arlindotech/sistema-gestao-produtos.git
+Copie para o XAMPP:
