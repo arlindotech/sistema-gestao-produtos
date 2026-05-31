@@ -1,0 +1,26 @@
+# Configurações
+.htaccess
+.htpasswd
+
+# Arquivos temporários
+*.tmp
+*.log
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Mac
+.DS_Store
+
+# Arquivos de teste (opcional - remover se não quiser subir)
+teste.php
+testar_banco.php
+testar_link.php
+inserir_usuario.php

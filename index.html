@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Produtos - Sistema de Informações</title>
+    <meta name="description" content="Sistema de gestão de informações para controle de produtos, estoque e inventário">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    
+</head>
+<body>
+    <!-- NAVEGAÇÃO -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-chart-line"></i> 
+                <span class="fw-bold">Gestão de Produtos</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home"></i> Início
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.php">
+                            <i class="fas fa-tachometer-alt"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cadastro.html">
+                            <i class="fas fa-plus-circle"></i> Cadastrar
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+                            <i class="fas fa-sign-in-alt"></i> Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main>
+        <div class="container my-5">
+            <div class="hero-section text-white">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <h1 class="display-4 fw-bold mb-3">
+                            Sistema de <span class="text-warning">Gestão de Informações</span>
+                        </h1>
+                        <p class="lead mb-4">
+                            Gerencie seus produtos de forma simples, rápida e segura. 
+                            Controle estoque, preços e muito mais em um só lugar.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="dashboard.php" class="btn btn-light btn-custom">
+                                <i class="fas fa-arrow-right"></i> Acessar Sistema
+                            </a>
+                            <a href="cadastro.html" class="btn btn-outline-light btn-custom">
+                                <i class="fas fa-plus-circle"></i> Novo Produto
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" 
+                             alt="Gestão de Produtos" 
+                             class="img-fluid" 
+                             style="max-width: 250px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- STATS SECTION -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="stats-card">
+                        <i class="fas fa-boxes fa-3x text-primary mb-3"></i>
+                        <div class="stats-number" id="totalProdutos">-</div>
+                        <p class="text-muted mb-0">Produtos Cadastrados</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stats-card">
+                        <i class="fas fa-users fa-3x text-success mb-3"></i>
+                        <div class="stats-number" id="totalUsuarios">-</div>
+                        <p class="text-muted mb-0">Usuários Ativos</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stats-card">
+                        <i class="fas fa-chart-line fa-3x text-warning mb-3"></i>
+                        <div class="stats-number" id="totalEstoque">-</div>
+                        <p class="text-muted mb-0">Unidades em Estoque</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FEATURES SECTION -->
+            <h2 class="text-center mb-5">
+                <i class="fas fa-star text-primary"></i> 
+                Funcionalidades do Sistema
+                <i class="fas fa-star text-primary"></i>
+            </h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card card h-100 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Cadastro de Produtos</h5>
+                            <p class="card-text text-muted">
+                                Registre novos produtos com nome, descrição, preço e quantidade de forma intuitiva.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card card h-100 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-edit"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Edição e Remoção</h5>
+                            <p class="card-text text-muted">
+                                Atualize ou exclua produtos facilmente com confirmação de segurança.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card card h-100 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Pesquisa Rápida</h5>
+                            <p class="card-text text-muted">
+                                Encontre produtos por nome ou descrição com busca em tempo real.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card card h-100 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Relatórios</h5>
+                            <p class="card-text text-muted">
+                                Visualize estatísticas e métricas do seu estoque.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card card h-100 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Segurança</h5>
+                            <p class="card-text text-muted">
+                                Sistema com autenticação de usuários e sessões protegidas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card card h-100 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Responsivo</h5>
+                            <p class="card-text text-muted">
+                                Acesse de qualquer dispositivo: computador, tablet ou smartphone.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA SECTION -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="bg-light rounded-4 p-5 text-center">
+                        <h3 class="mb-3">Pronto para começar?</h3>
+                        <p class="text-muted mb-4">
+                            Faça login ou crie uma conta para começar a gerenciar seus produtos.
+                        </p>
+                        <div class="d-flex gap-3 justify-content-center flex-wrap">
+                            <a href="login.html" class="btn btn-primary btn-lg px-4">
+                                <i class="fas fa-sign-in-alt"></i> Fazer Login
+                            </a>
+                            <a href="registrar.html" class="btn btn-outline-primary btn-lg px-4">
+                                <i class="fas fa-user-plus"></i> Criar Conta
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">
+                <i class="fas fa-chart-line"></i> &copy; 2026 - Sistema de Gestão de Informações
+            </p>
+            <small>
+                Desenvolvido por: Mucamuene | 
+                <i class="fas fa-envelope"></i> arlindomario.mucamuene@gmail.com
+            </small>
+            <div class="mt-2">
+                <a href="#" class="text-white-50 me-3"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-white-50 me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white-50 me-3"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Carregar estatísticas via AJAX
+        document.addEventListener('DOMContentLoaded', function() {
+            // Buscar total de produtos
+            fetch('php/buscar_produtos.php?termo=')
+                .then(response => response.text())
+                .then(html => {
+                    const parser = new DOMParser();
+                    const doc = parser.parseFromString(html, 'text/html');
+                    const totalRows = doc.querySelectorAll('tbody tr').length;
+                    const totalElement = document.getElementById('totalProdutos');
+                    if(totalElement) totalElement.textContent = totalRows;
+                })
+                .catch(error => console.error('Erro:', error));
+            
+            // Animar números (efeito visual)
+            const statsNumbers = document.querySelectorAll('.stats-number');
+            statsNumbers.forEach(el => {
+                const finalValue = el.textContent;
+                if(finalValue !== '-') {
+                    let current = 0;
+                    const increment = Math.ceil(parseInt(finalValue) / 50);
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if(current >= parseInt(finalValue)) {
+                            el.textContent = finalValue;
+                            clearInterval(timer);
+                        } else {
+                            el.textContent = current;
+                        }
+                    }, 30);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
